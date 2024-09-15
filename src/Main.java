@@ -1,5 +1,5 @@
-import prototype.Circle;
-import prototype.Rectangle;
+import creational.prototype.Circle;
+import creational.prototype.Rectangle;
 
 public class Main {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package prototype;
+package creational.prototype;
 
 public class Circle extends Shape {
     private int radius;

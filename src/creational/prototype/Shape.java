@@ -1,4 +1,4 @@
-package prototype;
+package creational.prototype;
 
 abstract class Shape {
     private int x;
