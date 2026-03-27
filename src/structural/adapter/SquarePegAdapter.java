@@ -1,12 +1,12 @@
 package structural.adapter;
 
 public class SquarePegAdapter extends RoundPeg {
-    private SquarePeg squarePeg;
+    private final SquarePeg squarePeg;
     public SquarePegAdapter(SquarePeg squarePeg) {
         this.squarePeg = squarePeg;
     }
     @Override
     public double getRadius() {
-        return (Math.sqrt(Math.pow((squarePeg.getWidth() / 2), 2) * 2));
+        return (Math.sqrt(Math.pow(((double) squarePeg.getWidth() / 2), 2) * 2));
     }
 }
